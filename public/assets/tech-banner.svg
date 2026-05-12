@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Technical blog banner</title>
+  <desc id="desc">A dark technical dashboard style banner with grid lines and cyan accents.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151b24"/>
+      <stop offset="0.55" stop-color="#090d13"/>
+      <stop offset="1" stop-color="#05070b"/>
+    </linearGradient>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0v56" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#surface)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <path d="M120 520h1040M120 190h312m190 0h538M120 320h206m284 0h550" fill="none" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="2"/>
+  <path d="M168 244l92-92h192l92 92-92 92H260zM724 244l92-92h244l92 92-92 92H816zM444 480l92-92h244l92 92-92 92H536z" fill="none" stroke="#2dd4bf" stroke-opacity="0.46" stroke-width="3"/>
+  <circle cx="260" cy="152" r="7" fill="#fbbf24"/>
+  <circle cx="544" cy="244" r="7" fill="#7dd3fc"/>
+  <circle cx="872" cy="480" r="7" fill="#fbbf24"/>
+  <text x="120" y="620" fill="#e5f7ff" font-family="JetBrains Mono, ui-monospace, monospace" font-size="54" font-weight="700" letter-spacing="2">TOMO-CAT</text>
+  <text x="124" y="660" fill="#7dd3fc" fill-opacity="0.82" font-family="JetBrains Mono, ui-monospace, monospace" font-size="22">CODE / SYSTEMS / NOTES</text>
+</svg>

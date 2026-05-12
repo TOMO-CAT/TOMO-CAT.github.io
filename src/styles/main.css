@@ -2,16 +2,17 @@
 
 @layer components {
     .card-base {
-        @apply rounded-[var(--radius-large)] overflow-hidden bg-[var(--card-bg)] transition;
+        @apply rounded-[var(--radius-large)] overflow-hidden bg-[var(--card-bg)] border border-[var(--card-border)] transition;
+        box-shadow: 0 14px 38px var(--card-shadow-color);
     }
     h1, h2, h3, h4, h5, h6, p, a, span, li, ul, ol, blockquote, code, pre, table, th, td, strong {
         @apply transition;
     }
     .card-shadow {
-        @apply drop-shadow-[0_2px_4px_rgba(0,0,0,0.005)]
+        box-shadow: 0 14px 38px var(--card-shadow-color);
     }
     .expand-animation {
-        @apply relative before:ease-out before:transition active:bg-none hover:before:bg-[var(--btn-plain-bg-hover)] active:before:bg-[var(--btn-plain-bg-active)] z-0
+        @apply relative before:ease-out before:transition before:duration-200 active:bg-none hover:before:bg-[var(--btn-plain-bg-hover)] active:before:bg-[var(--btn-plain-bg-active)] z-0
         before:absolute before:rounded-[inherit] before:inset-0 before:scale-[0.85] hover:before:scale-100 before:-z-10
     }
     .link {
@@ -21,7 +22,8 @@
         @apply transition rounded-md p-1.5 -m-1.5 expand-animation;
     }
     .float-panel {
-        @apply top-[5.25rem] rounded-[var(--radius-large)] overflow-hidden bg-[var(--float-panel-bg)] transition shadow-xl dark:shadow-none
+        @apply top-[5.25rem] rounded-[var(--radius-large)] overflow-hidden bg-[var(--float-panel-bg)] border border-[var(--card-border)] transition;
+        box-shadow: 0 14px 38px var(--card-shadow-color);
     }
     .float-panel-closed {
         @apply -translate-y-1 opacity-0 pointer-events-none
@@ -31,7 +33,7 @@
     }
 
     .btn-card {
-        @apply transition flex items-center justify-center bg-[var(--card-bg)] hover:bg-[var(--btn-card-bg-hover)]
+        @apply transition flex items-center justify-center bg-[var(--card-bg)] border border-[var(--card-border)] hover:bg-[var(--btn-card-bg-hover)]
         active:bg-[var(--btn-card-bg-active)]
     }
     .btn-card.disabled {
@@ -51,7 +53,7 @@
         }
     }
     .btn-regular {
-        @apply transition flex items-center justify-center bg-[var(--btn-regular-bg)] hover:bg-[var(--btn-regular-bg-hover)] active:bg-[var(--btn-regular-bg-active)]
+        @apply transition flex items-center justify-center bg-[var(--btn-regular-bg)] border border-[var(--card-border)] hover:bg-[var(--btn-regular-bg-hover)] active:bg-[var(--btn-regular-bg-active)]
         text-[var(--btn-content)] dark:text-white/75
     }
 
@@ -110,6 +112,84 @@
     .btn-regular-dark.success {
         @apply bg-[oklch(0.75_0.14_var(--hue))] dark:bg-[oklch(0.75_0.14_var(--hue))]
     }
+}
+
+html {
+    color-scheme: light dark;
+}
+
+body {
+    font-family: "Roboto", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--page-bg);
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: -72px;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+        linear-gradient(var(--grid-line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+    background-size: 72px 72px;
+    mask-image: linear-gradient(to bottom, black, transparent 82%);
+    will-change: transform;
+    animation: tech-grid-drift 32s linear infinite;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: -12vmax;
+    z-index: -2;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 78% 14%, var(--page-glow), transparent 28vmax),
+        radial-gradient(circle at 8% 78%, rgba(45, 212, 191, 0.12), transparent 24vmax),
+        linear-gradient(135deg, transparent 0%, transparent 50%, var(--page-glow) 100%);
+    will-change: transform, opacity;
+    animation: tech-ambient-shift 18s ease-in-out infinite alternate;
+}
+
+@keyframes tech-grid-drift {
+    from {
+        transform: translate3d(0, 0, 0);
+    }
+    to {
+        transform: translate3d(72px, 72px, 0);
+    }
+}
+
+@keyframes tech-ambient-shift {
+    from {
+        opacity: 0.58;
+        transform: translate3d(-1.5vmax, -1vmax, 0) scale(1);
+    }
+    to {
+        opacity: 0.9;
+        transform: translate3d(1.5vmax, 1vmax, 0) scale(1.04);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body::before,
+    body::after {
+        animation: none;
+        transform: none;
+    }
+}
+
+button,
+a {
+    touch-action: manipulation;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
 }
 
 .custom-md img, #post-cover img {

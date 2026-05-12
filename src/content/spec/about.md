@@ -1,9 +1,12 @@
 # About
-This is the demo site for [Fuwari](https://github.com/saicaca/fuwari).
 
-::github{repo="saicaca/fuwari"}
+这里是 TOMO-CAT 的个人技术博客，用来记录工程实践、系统设计、工具链和长期学习笔记。
 
-> ### Sources of images used in this site
-> - [Unsplash](https://unsplash.com/)
-> - [星と少女](https://www.pixiv.net/artworks/108916539) by [Stella](https://www.pixiv.net/users/93273965)
-> - [Rabbit - v1.4 Showcase](https://civitai.com/posts/586908) by [Rabbit_YourMajesty](https://civitai.com/user/Rabbit_YourMajesty)
+我更关注可维护的实现、清晰的架构边界，以及把复杂问题拆到可以落地的程度。
+
+## Topics
+
+- Web engineering
+- Systems and infrastructure
+- Automation and developer tools
+- Reading notes and experiments

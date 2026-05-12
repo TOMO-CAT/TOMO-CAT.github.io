@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">TOMO-CAT technical avatar</title>
+  <desc id="desc">A dark geometric monogram avatar with cyan technical grid lines.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#121821"/>
+      <stop offset="1" stop-color="#05070b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="512" height="512" rx="48" fill="url(#surface)"/>
+  <rect width="512" height="512" fill="url(#grid)"/>
+  <path d="M88 160V92h336v68M104 352v68h304v-68" fill="none" stroke="#7dd3fc" stroke-opacity="0.36" stroke-width="10"/>
+  <path d="M134 256h244M256 134v244" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+  <circle cx="256" cy="256" r="132" fill="#0b1018" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="3"/>
+  <path d="M164 188h184v42h-67v96h-50v-96h-67z" fill="url(#accent)"/>
+  <path d="M188 350l40-58h56l40 58h-51l-17-26-17 26z" fill="#e5f7ff"/>
+  <path d="M112 104h36M364 408h36M408 112v36M104 364v36" fill="none" stroke="#fbbf24" stroke-width="8" stroke-linecap="square"/>
+</svg>
