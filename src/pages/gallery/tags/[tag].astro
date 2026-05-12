@@ -1,0 +1,24 @@
+---
+import GalleryPanel from "@components/GalleryPanel.astro";
+import MainGridLayout from "@layouts/MainGridLayout.astro";
+import { getGalleryItemsByTag, getGalleryTags } from "../../../data/gallery";
+
+export function getStaticPaths() {
+	return getGalleryTags().map((tag) => ({
+		params: { tag: tag.slug },
+		props: { tagName: tag.name },
+	}));
+}
+
+interface Props {
+	tagName: string;
+}
+
+const { tagName } = Astro.props;
+const tags = getGalleryTags();
+const items = getGalleryItemsByTag(tagName);
+---
+
+<MainGridLayout title={`Gallery - ${tagName}`} description={`Images tagged ${tagName}.`}>
+	<GalleryPanel items={items} tags={tags} activeTag={tagName} />
+</MainGridLayout>

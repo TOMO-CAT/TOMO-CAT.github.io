@@ -1,0 +1,11 @@
+---
+import GalleryPanel from "@components/GalleryPanel.astro";
+import MainGridLayout from "@layouts/MainGridLayout.astro";
+import { galleryItems, getGalleryTags } from "../../data/gallery";
+
+const tags = getGalleryTags();
+---
+
+<MainGridLayout title="Gallery" description="Images, avatars, travel notes, and visual collections.">
+	<GalleryPanel items={galleryItems} tags={tags} />
+</MainGridLayout>
