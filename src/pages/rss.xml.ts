@@ -20,7 +20,7 @@ export async function GET(context: APIContext) {
 	const blog = await getSortedPosts();
 	const site = context.site
 		? new URL(url("/"), context.site).toString()
-		: "https://tomo-cat.github.io/blog/";
+		: "https://tomo-cat.github.io/";
 
 	return rss({
 		title: siteConfig.title,
