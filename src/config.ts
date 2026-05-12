@@ -1,4 +1,5 @@
 import type {
+	CommentConfig,
 	ExpressiveCodeConfig,
 	LicenseConfig,
 	NavBarConfig,
@@ -73,6 +74,23 @@ export const licenseConfig: LicenseConfig = {
 	enable: true,
 	name: "CC BY-NC-SA 4.0",
 	url: "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+};
+
+export const commentConfig: CommentConfig = {
+	enable: true,
+	giscus: {
+		repo: "TOMO-CAT/TOMO-CAT.github.io",
+		repoId: "R_kgDOSagyng",
+		category: "General",
+		categoryId: "", // Fill this after enabling GitHub Discussions and selecting a Giscus category.
+		mapping: "pathname",
+		strict: false,
+		reactionsEnabled: true,
+		emitMetadata: false,
+		inputPosition: "bottom",
+		lang: "zh-CN",
+		loading: "lazy",
+	},
 };
 
 export const expressiveCodeConfig: ExpressiveCodeConfig = {

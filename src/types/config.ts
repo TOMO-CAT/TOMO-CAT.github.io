@@ -77,6 +77,25 @@ export type LicenseConfig = {
 	url: string;
 };
 
+export type GiscusConfig = {
+	repo: `${string}/${string}`;
+	repoId: string;
+	category: string;
+	categoryId: string;
+	mapping: "pathname" | "url" | "title" | "og:title" | "specific" | "number";
+	strict: boolean;
+	reactionsEnabled: boolean;
+	emitMetadata: boolean;
+	inputPosition: "top" | "bottom";
+	lang: string;
+	loading: "lazy" | "eager";
+};
+
+export type CommentConfig = {
+	enable: boolean;
+	giscus: GiscusConfig;
+};
+
 export type LIGHT_DARK_MODE =
 	| typeof LIGHT_MODE
 	| typeof DARK_MODE
