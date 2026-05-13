@@ -14,6 +14,58 @@ export type GalleryTag = {
 	slug: string;
 };
 
+const avatarItems: GalleryItem[] = [
+	{
+		id: "avatar-1",
+		title: "头像 1",
+		image: "/assets/gallery/avatars/1.jpg",
+		tags: ["头像"],
+		alt: "Avatar 1",
+	},
+	{
+		id: "avatar-2",
+		title: "头像 2",
+		image: "/assets/gallery/avatars/2.jpeg",
+		tags: ["头像"],
+		alt: "Avatar 2",
+	},
+	{
+		id: "avatar-3",
+		title: "头像 3",
+		image: "/assets/gallery/avatars/3.png",
+		tags: ["头像"],
+		alt: "Avatar 3",
+	},
+	{
+		id: "avatar-4",
+		title: "头像 4",
+		image: "/assets/gallery/avatars/4.png",
+		tags: ["头像"],
+		alt: "Avatar 4",
+	},
+	{
+		id: "avatar-5",
+		title: "头像 5",
+		image: "/assets/gallery/avatars/5.jpg",
+		tags: ["头像"],
+		alt: "Avatar 5",
+	},
+	{
+		id: "avatar-6",
+		title: "头像 6",
+		image: "/assets/gallery/avatars/6.png",
+		tags: ["头像"],
+		alt: "Avatar 6",
+	},
+	{
+		id: "avatar-7",
+		title: "头像 7",
+		image: "/assets/gallery/avatars/7.jpg",
+		tags: ["头像"],
+		alt: "Avatar 7",
+	},
+];
+
 export const galleryItems: GalleryItem[] = [
 	{
 		id: "tech-avatar",
@@ -39,6 +91,7 @@ export const galleryItems: GalleryItem[] = [
 		description: "低饱和深色网格，适合技术博客横幅和视觉背景。",
 		alt: "Technical blog banner",
 	},
+	...avatarItems,
 ];
 
 export function slugifyTag(tag: string): string {

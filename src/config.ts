@@ -82,7 +82,7 @@ export const commentConfig: CommentConfig = {
 		repo: "TOMO-CAT/TOMO-CAT.github.io",
 		repoId: "R_kgDOSagyng",
 		category: "General",
-		categoryId: "", // Fill this after enabling GitHub Discussions and selecting a Giscus category.
+		categoryId: "DIC_kwDOSagyns4C893m",
 		mapping: "pathname",
 		strict: false,
 		reactionsEnabled: true,
